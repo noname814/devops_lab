@@ -30,7 +30,7 @@ public class MainController {
         int per = Integer.parseInt(req.getParameter("per"));
 
         Student stud = rep.findById(id);
-        
+        String h= "hi";
         stud.setPercentage(per);
         rep.save(stud);
         return "success";
